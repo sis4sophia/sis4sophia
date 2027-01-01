@@ -1,7 +1,8 @@
 <h1 align="center">Hi there, I'm Sophia✨</h1>
-A passionate non-CS major beginner in biosignal processing </h3>
+A passionate non-CS major beginner in biosignal processing. Interested in EEG brain-computer interfaces, affective computing, multimodal cognitive-state sensing, neural networks, AI's application in solving bio-related problems. </h3>
 
-
+🌱 Progressively learning MNE-Python and biosignal processing
+🔭 Currently working on a project related to the EEG biomarker for mental reselience
 <h3 align="left">Languages and Tools:</h3>
 <p align="left"> <a href="https://www.python.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" alt="python" width="40" height="40"/> </a> </p>
 
